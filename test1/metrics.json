@@ -1,0 +1,9 @@
+{
+  "precision": 0.6825380529924872,
+  "recall": 0.7280388983950961,
+  "f1": 0.704554612496393,
+  "iou": 0.5438705691526129,
+  "test_tiles": 1032,
+  "threshold": 0.5,
+  "note": "Pixel-level metrics against BDOT10k-derived masks; not necessarily accuracy against true visible roof edges."
+}
